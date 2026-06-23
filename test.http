@@ -1,0 +1,5 @@
+POST http://localhost:8080/api/ai/ask
+Content-Type: text/plain
+
+
+Столица Гондураса?
